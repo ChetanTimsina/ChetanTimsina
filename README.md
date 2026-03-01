@@ -8,8 +8,8 @@ Email Me 👉 ✉️ **chetantimsina01944@gmail.com** For Collaboration/Project 
 - 👯 **I’m looking to collaborate on:** Web and Mobile Application Development and Database Management
 - 🤔 **I’m looking for help with:** Reaching out to tech industries
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Chetantimsina01944@gmail.com
-- 😄 **Pronouns:** Chetan 
+- 📫 **How to reach me:** chetantimsina01944@gmail.com
+- 😄 **Pronouns:** He / Him
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
   
 ## 🌐 Socials:
