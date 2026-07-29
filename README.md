@@ -1,4 +1,5 @@
 # 💫 Hi 👋, I'm Chetan Timsina
+**A passionate Bachelor of Engineering in Information Technology || Full Stack Developer || From Bhutan**
 <picture>
  <source media="(prefers-color-scheme: dark)"
  srcset="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/dark.svg">
@@ -7,6 +8,20 @@
  <img alt="Chetan Timsina" src="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/
 light.svg">
 </picture>
+---
+
+<!-- Snake Game Repo View -->
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
+---
+
+
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 ---
 
 ## 🚀 Featured Projects
@@ -55,24 +70,3 @@ light.svg">
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)  
 
 ---
-
-<!-- Snake Game Repo View -->
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
----
-
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ChetanTimsina&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=ChetanTimsina&icon=0&color=0)](https://visitcount.itsvg.in)
