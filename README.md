@@ -9,44 +9,21 @@
  <img alt="Chetan Timsina" src="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/
 light.svg">
 </picture>
----
+
 
 <!-- Snake Game Repo View -->
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
----
+
 
 
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
----
 
-## 🚀 Featured Projects
-
-### 🔹 Social Media Web App
-- Built with Next.js, Prisma & PostgreSQL  
-- Features: Authentication, Posts, Friend System, API-based architecture  
-- Focused on scalable backend and clean UI  
-
-### 🔹 AI Chatbot (In Progress)
-- Context-aware chatbot system  
-- Backend-driven logic with real-time interaction  
-- Focus on performance and smart responses  
-
-### 🔹 Baby Cradle IoT System
-- Arduino-based automation project  
-- Sensors for temperature, sound & motion detection  
-- Real-time alerts and monitoring system  
-
-### 🔹 C# / .NET Projects (Coming Soon)
-- Currently learning and building backend applications using .NET  
-- Focus on API development and enterprise-level architecture  
-
----
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/chetan.timsina.2025) 
@@ -71,3 +48,25 @@ light.svg">
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)  
 
 ---
+
+## 🚀 Featured Projects
+
+### 🔹 Social Media Web App
+- Built with Next.js, Prisma & PostgreSQL  
+- Features: Authentication, Posts, Friend System, API-based architecture  
+- Focused on scalable backend and clean UI  
+
+### 🔹 AI Chatbot (In Progress)
+- Context-aware chatbot system  
+- Backend-driven logic with real-time interaction  
+- Focus on performance and smart responses  
+
+### 🔹 Baby Cradle IoT System
+- Arduino-based automation project  
+- Sensors for temperature, sound & motion detection  
+- Real-time alerts and monitoring system  
+
+### 🔹 C# / .NET Projects (Coming Soon)
+- Currently learning and building backend applications using .NET  
+- Focus on API development and enterprise-level architecture  
+
