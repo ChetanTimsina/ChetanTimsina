@@ -1,5 +1,6 @@
 # 💫 Hi 👋, I'm Chetan Timsina
 **A passionate Bachelor of Engineering in Information Technology || Full Stack Developer || From Bhutan**
+---
 <picture>
  <source media="(prefers-color-scheme: dark)"
  srcset="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/dark.svg">
