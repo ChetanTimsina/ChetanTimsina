@@ -1,17 +1,12 @@
 # 💫 Hi 👋, I'm Chetan Timsina
-**A passionate Bachelor of Engineering in Information Technology || Full Stack Developer || From Bhutan**
-
-Email Me 👉 ✉️ **chetantimsina01944@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-
-- 🔭 **I’m currently working on:** Real-time Chatbot System & Social Media Web App  
-- 🌱 **I’m currently learning:** Advanced Next.js, Backend Architecture & C# / .NET Development  
-- 👯 **I’m looking to collaborate on:** Scalable Web Applications & Backend Systems  
-- 🤔 **I’m looking for help with:** Industry exposure & internship opportunities  
-- 💬 **Ask me about:** Full Stack Development, APIs, Databases, and Real-time Systems  
-- 📫 **How to reach me:** chetantimsina01944@gmail.com  
-- 😄 **Pronouns:** He / Him  
-- ⚡ **Fun fact:** I enjoy building systems that solve real-world problems 🚀  
-
+<picture>
+ <source media="(prefers-color-scheme: dark)"
+ srcset="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/dark.svg">
+ <source media="(prefers-color-scheme: light)"
+ srcset="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/light.svg">
+ <img alt="Chetan Timsina" src="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/
+light.svg">
+</picture>
 ---
 
 ## 🚀 Featured Projects
