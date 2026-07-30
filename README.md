@@ -4,10 +4,11 @@
 <picture>
  <source media="(prefers-color-scheme: dark)"
  srcset="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/dark.svg">
- <source media="(prefers-color-scheme: light)"
+ <!-- Edit it back to light color later after correcting -->
+ <source media="(prefers-color-scheme: light)" 
  srcset="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/light.svg">
  <img alt="Chetan Timsina" src="https://raw.githubusercontent.com/ChetanTimsina/ChetanTimsina/main/
-light.svg">
+dark.svg">
 </picture>
 
 
