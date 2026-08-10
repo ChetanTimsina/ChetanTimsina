@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Chetan Timsina
+# Hi, I'm Chetan Timsina
 **A passionate Bachelor of Engineering in Information Technology || Full Stack Developer || From Bhutan**
 ---
 <picture>
